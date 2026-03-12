@@ -5,11 +5,11 @@ export default function Home() {
     <main className="min-h-screen bg-gradient-to-b from-gray-50 to-white">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         {/* 头部个人信息 */}
-        <section className="py-8 mb-12">
+        <section className="py-4 mb-2">
           <div className="text-center space-y-4">
             <div className="mb-6 flex justify-center">
               <div className="w-32 h-32 rounded-full overflow-hidden border-4 border-white shadow-lg">
-                <Image
+        <Image
                   src="/avatar.JPG"
                   alt="雷秀秀的照片"
                   width={128}
@@ -33,61 +33,90 @@ export default function Home() {
                 <span>18108632872</span>
               </div>
             </div>
+            {/* 导航栏 */}
+<div className="mt-4">
+  <nav className="flex justify-center bg-white shadow-sm rounded-2xl px-2 py-1 w-full gap-1">
+    <a href="#education" 
+       className="px-4 py-2 rounded-xl text-gray-500 hover:bg-gray-100 hover:text-gray-900 transition-all duration-200 text-sm font-medium">
+      教育背景
+    </a>
+    <a href="#experience" 
+       className="px-4 py-2 rounded-xl text-gray-500 hover:bg-gray-100 hover:text-gray-900 transition-all duration-200 text-sm font-medium">
+      工作与实习
+    </a>
+    <a href="#projects" 
+       className="px-4 py-2 rounded-xl text-gray-500 hover:bg-gray-100 hover:text-gray-900 transition-all duration-200 text-sm font-medium">
+      Vibe Coding 项目
+    </a>
+    <a href="#organizations" 
+       className="px-4 py-2 rounded-xl text-gray-500 hover:bg-gray-100 hover:text-gray-900 transition-all duration-200 text-sm font-medium">
+      组织经历
+    </a>
+    <a href="#certificates" 
+       className="px-4 py-2 rounded-xl text-gray-500 hover:bg-gray-100 hover:text-gray-900 transition-all duration-200 text-sm font-medium">
+      证书 / 技能
+    </a>
+  </nav>
+</div>
           </div>
         </section>
 
         {/* 教育背景 */}
-        <section className="mb-12">
-          <h2 className="text-lg font-bold mb-6 flex items-center after:content-[''] after:h-[1px] after:flex-1 after:ml-4 after:bg-gray-200">教育背景</h2>
-          <div className="space-y-6">
-            <div className="bg-white rounded-xl shadow-sm border border-gray-100 p-6 hover:shadow-md transition-shadow">
-              <h3 className="text-base font-bold">华中农业大学（211）</h3>
-              <p className="text-sm text-gray-500 mb-2">工商管理 | 2018.09-2022.06</p>
-              <p className="text-sm text-gray-600 mb-3">GPA: 3.5/4.0</p>
-              <div className="space-y-3">
-                <div>
-                  <h4 className="text-sm font-medium text-gray-600 mb-1.5">主修课程：</h4>
-                  <p className="text-sm text-gray-600">统计学、中级计量、战略管理、中级宏观、中级微观、数学建模、Python、财会、拓扑学、证券市场分析、市场预测等</p>
-                </div>
-              </div>
-            </div>
-            
-            <div className="bg-white rounded-xl shadow-sm border border-gray-100 p-6 hover:shadow-md transition-shadow">
-              <h3 className="text-base font-bold">华中农业大学</h3>
-              <p className="text-sm text-gray-500 mb-2">数据科学 荣誉辅修 | 2020.02-2021.02</p>
-              <div>
-                <h4 className="text-sm font-medium text-gray-600 mb-1.5">主修课程：</h4>
-                <p className="text-sm text-gray-600">SAS基础、非参数统计与SAS、多元统计分析与SAS、统计模拟与可视化、贝叶斯统计、时间序列分析、Python实战等</p>
-              </div>
-            </div>
-          </div>
-        </section>
+<section id="education" className="mb-12">
+  <h2 className="text-lg font-bold mb-6 flex items-center after:content-[''] after:h-[1px] after:flex-1 after:ml-4 after:bg-gray-200">教育背景</h2>
+  <div className="space-y-4">
+    <div className="bg-white rounded-xl shadow-sm border border-gray-100 p-6 hover:shadow-md transition-shadow">
+      <div className="flex justify-between items-start mb-1">
+        <h3 className="text-base font-bold">鲁汶大学（QS61）计算机科学-数字人文(高级硕士)</h3>
+        <span className="text-sm text-gray-400 shrink-0 ml-4">2025.09-2026.08</span>
+      </div>
+      <p className="text-sm text-gray-600">
+        <span className="font-medium">主修课程：</span>
+        数据结构、计算语言学、信息系统、数据挖掘、图数据库、数据可视化、脚本语言等
+      </p>
+    </div>
+    <div className="bg-white rounded-xl shadow-sm border border-gray-100 p-6 hover:shadow-md transition-shadow">
+      <div className="flex justify-between items-start mb-1">
+        <h3 className="text-base font-bold">华中农业大学（211）工商管理(本科)+数据科学(辅修)</h3>
+        <span className="text-sm text-gray-400 shrink-0 ml-4">2018.09-2022.06</span>
+      </div>
+      <p className="text-sm text-gray-600">
+        <span className="font-medium">主修课程：</span>
+        统计学、中级计量、机器学习、中级宏观、数学建模、Python、财会、拓扑学、战略管理等
+      </p>
+    </div>
+  </div>
+</section>
 
         {/* 工作与实习经历 */}
-        <section className="mb-12 overflow-hidden">
+        <section id="experience" className="mb-12 overflow-hidden">
           <h2 className="text-lg font-bold mb-6 flex items-center after:content-[''] after:h-[1px] after:flex-1 after:ml-4 after:bg-gray-200">工作与实习经历</h2>
-          <p className="text-sm text-gray-400 mb-4 text-center">← 向左滑动查看更多 →</p>
+          <p className="text-sm text-gray-400 mb-4 text-center">← 左右滑动查看更多 →</p>
           <div className="flex overflow-x-auto pb-6 gap-6 snap-x snap-mandatory">
             {/* 互联网产品研究 */}
             <div className="snap-center shrink-0 first:pl-4 last:pr-4">
               <div className="w-[400px] h-[600px] bg-white rounded-xl shadow-sm border border-gray-100 p-6 hover:shadow-md transition-all duration-300 hover:-translate-y-1">
                 <div className="h-full overflow-y-auto pr-2 scrollbar-thin scrollbar-thumb-gray-200 scrollbar-track-gray-50">
                   <h3 className="text-base font-bold sticky top-0 bg-white pb-2">
-                    互联网产品研究（自学）
+                    BlueX Trade
                   </h3>
-                  <p className="text-sm text-gray-500 mb-3">2024.11-2025.04</p>
+                  <p className="text-sm text-gray-500 mb-3">产品经理 | 2025.04-2025.09</p>
                   <div className="space-y-4">
                     <div>
-                      <h4 className="text-sm font-medium text-gray-700 mb-2">数据分析</h4>
-                      <p className="text-sm text-gray-600">深入学习数据分析。能利用Tableau进行数据可视化，掌握SQL数据库操作，并通过LeetCode和牛客网进行练习</p>
+                      <h4 className="text-sm font-medium text-gray-700 mb-2">端到端流程数字化</h4>
+                      <p className="text-sm text-gray-600">负责公司产品交易流程数字化迁移(供应链金融、发票管理、组织入驻等)，覆盖100+表单、1,300+字段和40+审批节点，实现跨部门操作自动化，替代手工流程</p>
                     </div>
                     <div>
-                      <h4 className="text-sm font-medium text-gray-700 mb-2">商业分析</h4>
-                      <p className="text-sm text-gray-600">能高效进行信息检索、搜集和总结归纳。完成多项商业分析课，包括中国科学技术大学《信息管理与分析》课程，Victor Cheng主讲的《Case Interview Secrets》课程，B站《金融与商业分析》课程，输出《中国自动驾驶芯片报告》</p>
+                      <h4 className="text-sm font-medium text-gray-700 mb-2">业务流程与数据架构优化</h4>
+                      <p className="text-sm text-gray-600">从0到1梳理并优化客户端、资金端及管理端关键操作流程，重构ER图并重新定义客户、零售商与资金方入驻及交易逻辑，减少手动步骤约60%</p>
+                    </div>
+                     <div>
+                      <h4 className="text-sm font-medium text-gray-700 mb-2">产品功能与工作流设计</h4>
+                      <p className="text-sm text-gray-600">分析PIL、ARF、ARA、Onboarding等核心业务场景，完成10+模块原型设计，优化任务路由，设计表单配置与自动通知机制，业务处理速度提升50%</p>
                     </div>
                     <div>
-                      <h4 className="text-sm font-medium text-gray-700 mb-2">PM知识及项目实践</h4>
-                      <p className="text-sm text-gray-600">掌握Figma，ProcessOn等工具，基于以上知识，利用Cursor、Coze等平台，独立完成四个实战项目</p>
+                      <h4 className="text-sm font-medium text-gray-700 mb-2">竞品调研与体验优化</h4>
+                      <p className="text-sm text-gray-600">研究飞书、轻流等产品，改进页面设计(优化导航结构，统一组件库等);管理50+JIRA任务，跟进Bug修复及功能优化 </p>
                     </div>
                   </div>
                 </div>
@@ -104,47 +133,23 @@ export default function Home() {
                   <p className="text-sm text-gray-500 mb-3">战略分析 总裁办（实习） | 2024.03-2024.10</p>
                   <div className="space-y-4">
                     <div>
-                      <h4 className="text-sm font-medium text-gray-700 mb-2">LLM探索</h4>
-                      <p className="text-sm text-gray-600">掌握大型语言模型知识，完成Google《Generative AI》课程，吴恩达《大语言模型》系列课程学习。整理前沿信息源，阅读外文材料，输出每日行业动态；整理智能驾驶及芯片行业信息，梳理竞争格局、竞对动态等，更新情报系统</p>
+                      <h4 className="text-sm font-medium text-gray-700 mb-2">AI情报系统搭建</h4>
+                      <p className="text-sm text-gray-600">构建AI情报追踪工具，输出行业动态20+份;聚焦智能驾驶与芯片，梳理企业竞争格局，产出行业分析报告</p>
                     </div>
                     <div>
-                      <h4 className="text-sm font-medium text-gray-700 mb-2">辅助CEO（余凯）决策</h4>
-                      <p className="text-sm text-gray-600">通过各渠道对投资机构背调，形成报告协助CEO决策；制作CEO大客户拜访、上海车展等重要商务活动中的PPT材料</p>
+                      <h4 className="text-sm font-medium text-gray-700 mb-2">辅支持高层决策</h4>
+                      <p className="text-sm text-gray-600">完成对15+家海内外投资机构的背景调研，形成结构化报告协助CEO决策;为CEO准备7+场重要商务活动材料，包括大客户战略会谈PPT、上海车展配套演示文件等，确保内容专业、逻辑清晰</p>
                     </div>
                     <div>
-                      <h4 className="text-sm font-medium text-gray-700 mb-2">投资者关系</h4>
-                      <p className="text-sm text-gray-600">策划投资者日，和产品、资本运营等部门协调活动日程、人员分工，安排参观动线、demo车试驾等，增强投资者对公司认知</p>
+                      <h4 className="text-sm font-medium text-gray-700 mb-2">投资者关系管理</h4>
+                      <p className="text-sm text-gray-600">策划投资者日活动，和产品、资本运营等6个部门制定全流程方案，安排40+位投资者现场参与demo车试驾，满意度达98%</p>
                     </div>
                   </div>
                 </div>
               </div>
             </div>
 
-            {/* 海外申请 */}
-            <div className="snap-center shrink-0">
-              <div className="w-[400px] h-[600px] bg-white rounded-xl shadow-sm border border-gray-100 p-6 hover:shadow-md transition-all duration-300 hover:-translate-y-1">
-                <div className="h-full overflow-y-auto pr-2 scrollbar-thin scrollbar-thumb-gray-200 scrollbar-track-gray-50">
-                  <h3 className="text-base font-bold sticky top-0 bg-white pb-2">
-                    海外QS Top100高校申请（留学）
-                  </h3>
-                  <p className="text-sm text-gray-500 mb-3">2023.10-2024.02</p>
-                  <div className="space-y-4">
-                    <div>
-                      <h4 className="text-sm font-medium text-gray-700 mb-2">斩获6所QS Top100院校录取</h4>
-                      <p className="text-sm text-gray-600">独立完成8所院校申请，进行跨院校的专业、申请流程及文件梳理，利用AI辅助撰写PS、CV及研究计划等材料，将准备周期缩短50%，获曼彻斯特大学、爱丁堡大学等6份硕士录取，主攻数字与商业分析</p>
-                    </div>
-                    <div>
-                      <h4 className="text-sm font-medium text-gray-700 mb-2">经验变现</h4>
-                      <p className="text-sm text-gray-600">在小红书分享留学申请经验，单篇帖子最高观看量4w+次、点赞1k+，为某留学机构带来70个高潜客户leads，指导他人留学申请</p>
-                    </div>
-                    <div>
-                      <h4 className="text-sm font-medium text-gray-700 mb-2">语言能力突破</h4>
-                      <p className="text-sm text-gray-600">雅思突破7分，并以优秀成绩通过APS留德审核</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
+
 
             {/* 字节跳动 */}
             <div className="snap-center shrink-0">
@@ -208,9 +213,9 @@ export default function Home() {
           </div>
         </section>
 
-        {/* 项目展示 */}
-        <section className="mb-12 overflow-hidden">
-          <h2 className="text-lg font-bold mb-6 flex items-center after:content-[&apos;&apos;] after:h-[1px] after:flex-1 after:ml-4 after:bg-gray-200">项目展示</h2>
+        {/* Vibe Coding 项目展示 */}
+        <section id="projects" className="mb-12 overflow-hidden">
+          <h2 className="text-lg font-bold mb-6 flex items-center after:content-[&apos;&apos;] after:h-[1px] after:flex-1 after:ml-4 after:bg-gray-200">Vibe Coding 项目展示</h2>
           <p className="text-sm text-gray-400 mb-4 text-center">← 左右滑动，点击卡片查看详情 →</p>
           <div className="flex overflow-x-auto pb-6 gap-6 snap-x snap-mandatory">
             {/* 网易云音乐项目 */}
@@ -219,7 +224,7 @@ export default function Home() {
                 <div className="aspect-video relative bg-gradient-to-br from-red-50 to-gray-50">
                   <a href="/网易云原型图index.html" target="_blank" className="block w-full h-full">
                     <div className="absolute inset-0 flex items-center justify-center">
-                      <Image
+            <Image
                         src="/project-preview-music.png"
                         alt="音乐流媒体原型预览"
                         width={300}
@@ -230,11 +235,11 @@ export default function Home() {
                         查看原型演示
                       </span>
                     </div>
-                  </a>
-                </div>
+          </a>
+        </div>
                 <div className="p-4">
                   <h3 className="text-base font-bold mb-2 group-hover:text-red-500 transition-colors">音乐流媒体原型复刻</h3>
-                  <p className="text-sm text-gray-600">使用Cursor及Figma复刻网易云产品原型，设计涵盖音乐播放、歌单管理等核心功能模块。</p>
+                  <p className="text-sm text-gray-600">使用Cursor及Figma复刻网易云产品原型，设计涵盖音乐播放、歌单管理等功能模块。</p>
                 </div>
               </div>
             </div>
@@ -244,7 +249,7 @@ export default function Home() {
               <div className="w-[300px] bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-md transition-all duration-300 hover:-translate-y-1 group">
                 <div className="aspect-video relative bg-gradient-to-br from-blue-50 to-gray-50">
                   <div className="absolute inset-0 flex items-center justify-center">
-                    <Image
+          <Image
                       src="/project-preview-game.png"
                       alt="疯狂猜词小程序预览"
                       width={300}
@@ -269,7 +274,7 @@ export default function Home() {
                 <div className="aspect-video relative bg-gradient-to-br from-green-50 to-gray-50">
                   <a href="https://www.bilibili.com/video/BV1dGL7zwEjz/" target="_blank" className="block w-full h-full">
                     <div className="absolute inset-0 flex items-center justify-center">
-                      <Image
+          <Image
                         src="/project-preview-english.png"
                         alt="英语口语Agent预览"
                         width={300}
@@ -295,7 +300,7 @@ export default function Home() {
                 <div className="aspect-video relative bg-gradient-to-br from-purple-50 to-gray-50">
                   <a href="https://www.bilibili.com/video/BV1RVL7zhEvs/" target="_blank" className="block w-full h-full">
                     <div className="absolute inset-0 flex items-center justify-center">
-                      <Image
+          <Image
                         src="/project-preview-coze.png"
                         alt="Coze知识库插件预览"
                         width={300}
@@ -318,9 +323,9 @@ export default function Home() {
         </section>
 
         {/* 社团与组织经历 */}
-        <section className="mb-12 overflow-hidden">
+        <section id="organizations" className="mb-12 overflow-hidden">
           <h2 className="text-lg font-bold mb-6 flex items-center after:content-[&apos;&apos;] after:h-[1px] after:flex-1 after:ml-4 after:bg-gray-200">社团与组织经历</h2>
-          <p className="text-sm text-gray-400 mb-4 text-center">← 向左滑动查看更多 →</p>
+          <p className="text-sm text-gray-400 mb-4 text-center">← 左右滑动查看更多 →</p>
           <div className="flex overflow-x-auto pb-6 gap-6 snap-x snap-mandatory">
             {/* 学生会经历 */}
             <div className="snap-center shrink-0 first:pl-4 last:pr-4">
@@ -329,7 +334,7 @@ export default function Home() {
                   <h3 className="text-base font-bold sticky top-0 bg-white pb-2">
                     学生会
                   </h3>
-                  <p className="text-sm text-gray-500 mb-3">主席 | 2019.03-2020.03</p>
+                  <p className="text-sm text-gray-500 mb-3">主席 | 2020.03-2022.03</p>
                   <div className="space-y-4">
                     <div>
                       <h4 className="text-sm font-medium text-gray-700 mb-2">项目管理</h4>
@@ -373,8 +378,8 @@ export default function Home() {
         </section>
 
         {/* 证书/技能及其他 */}
-        <section className="mb-12">
-          <h2 className="text-lg font-bold mb-6 flex items-center after:content-[&apos;&apos;] after:h-[1px] after:flex-1 after:ml-4 after:bg-gray-200">证书 / 技能及其他</h2>
+        <section id="certificates" className="mb-12">
+          <h2 className="text-lg font-bold mb-6 flex items-center after:content-[&apos;&apos;] after:h-[1px] after:flex-1 after:ml-4 after:bg-gray-200">证书 / 技能</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {/* 数据分析软件 */}
             <div className="bg-white rounded-xl p-6 shadow-sm border border-gray-100 hover:shadow-md transition-all duration-300">
@@ -383,19 +388,16 @@ export default function Home() {
                   <path d="M3 3v18h18"/>
                   <path d="m19 9-5 5-4-4-3 3"/>
                 </svg>
-                数据分析软件
+                数据分析
               </h3>
               <div className="flex flex-wrap gap-2">
                 <span className="px-3 py-1 bg-blue-50 text-blue-600 rounded-full text-sm">SQL</span>
                 <span className="px-3 py-1 bg-blue-50 text-blue-600 rounded-full text-sm">Python</span>
                 <span className="px-3 py-1 bg-blue-50 text-blue-600 rounded-full text-sm">Tableau</span>
-                <span className="px-3 py-1 bg-blue-50 text-blue-600 rounded-full text-sm">SPSS</span>
-                <span className="px-3 py-1 bg-blue-50 text-blue-600 rounded-full text-sm">Stata</span>
-                <span className="px-3 py-1 bg-blue-50 text-blue-600 rounded-full text-sm">Sas</span>
               </div>
             </div>
 
-            {/* PM相关软件 */}
+            {/* 产品设计 */}
             <div className="bg-white rounded-xl p-6 shadow-sm border border-gray-100 hover:shadow-md transition-all duration-300">
               <h3 className="text-base font-bold mb-3 text-purple-600 flex items-center gap-2">
                 <svg xmlns="http://www.w3.org/2000/svg" className="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -403,18 +405,16 @@ export default function Home() {
                   <polyline points="10 17 15 12 10 7"/>
                   <line x1="15" y1="12" x2="3" y2="12"/>
                 </svg>
-                PM相关软件
+                产品设计
               </h3>
               <div className="flex flex-wrap gap-2">
                 <span className="px-3 py-1 bg-purple-50 text-purple-600 rounded-full text-sm">Figma</span>
                 <span className="px-3 py-1 bg-purple-50 text-purple-600 rounded-full text-sm">墨刀</span>
-                <span className="px-3 py-1 bg-purple-50 text-purple-600 rounded-full text-sm">Axure</span>
-                <span className="px-3 py-1 bg-purple-50 text-purple-600 rounded-full text-sm">ProcessOn</span>
                 <span className="px-3 py-1 bg-purple-50 text-purple-600 rounded-full text-sm">Xmind</span>
               </div>
             </div>
 
-            {/* 工作软件 */}
+            {/* AI工具 */}
             <div className="bg-white rounded-xl p-6 shadow-sm border border-gray-100 hover:shadow-md transition-all duration-300">
               <h3 className="text-base font-bold mb-3 text-green-600 flex items-center gap-2">
                 <svg xmlns="http://www.w3.org/2000/svg" className="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -425,16 +425,14 @@ export default function Home() {
                 工作软件
               </h3>
               <div className="flex flex-wrap gap-2">
-                <span className="px-3 py-1 bg-green-50 text-green-600 rounded-full text-sm">Excel</span>
-                <span className="px-3 py-1 bg-green-50 text-green-600 rounded-full text-sm">PowerPoint</span>
-                <span className="px-3 py-1 bg-green-50 text-green-600 rounded-full text-sm">Word</span>
-                <span className="px-3 py-1 bg-green-50 text-green-600 rounded-full text-sm">PS</span>
-                <span className="px-3 py-1 bg-green-50 text-green-600 rounded-full text-sm">PR</span>
+                <span className="px-3 py-1 bg-green-50 text-green-600 rounded-full text-sm">Cursor</span>
+                <span className="px-3 py-1 bg-green-50 text-green-600 rounded-full text-sm">Coze</span>
+                <span className="px-3 py-1 bg-green-50 text-green-600 rounded-full text-sm">Dify</span>
               </div>
             </div>
           </div>
         </section>
-      </div>
+    </div>
     </main>
   );
 }
